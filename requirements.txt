@@ -1,0 +1,11 @@
+streamlit
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+python-dotenv
+requests
+groq
+transformers
+accelerate
+torch

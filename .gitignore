@@ -1,0 +1,63 @@
+# -----------------------------
+# Python ignores
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+
+# Virtual environment
+venv/
+env/
+
+# VSCode settings
+.vscode/
+.idea/
+
+# Streamlit cache & logs
+.streamlit/
+**/.streamlit/
+logs/
+
+# Jupyter notebooks checkpoints (if added later)
+.ipynb_checkpoints/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Environment & sensitive config
+.env
+.env.local
+*.env
+
+# HuggingFace / Transformers cache
+~/.cache/
+.cache/
+huggingface/
+hf_cache/
+
+# FAISS index backups (optional)
+*.index
+
+# Model checkpoints (if downloaded)
+models/
+*.bin
+*.safetensors
+
+# Large CSV exports (if using)
+*.csv
+!data/*.csv  # allow your corpus CSVs inside data/
+
+# Python build artifacts
+build/
+dist/
+
+# Ignore Streamlit deploy artifacts
+.streamlit/secrets.toml
+
+# Ignore image cache
+images/generated/
